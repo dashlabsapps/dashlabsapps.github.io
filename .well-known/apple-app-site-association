@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8YA84SVPBS.com.fercamacho.pelotazo"],
+        "components": [
+          { "/": "/rebote/jugar*", "comment": "Frontenis: Pelotazo, partido con un amigo" }
+        ]
+      }
+    ]
+  }
+}

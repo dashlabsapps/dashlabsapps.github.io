@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Frontenis: Pelotazo · Juega con un amigo</title>
+<meta property="og:title" content="Juguemos Frontenis: Pelotazo">
+<meta property="og:description" content="Toca para conectarte al partido. Tap to join the match.">
+<script>
+// El código va después de "#": no se manda al servidor.
+var codigo = (location.hash || "").replace(/[^0-9A-Za-z]/g, "").toUpperCase().slice(0, 6);
+var m = document.createElement("meta");
+m.name = "apple-itunes-app";
+m.content = "app-id=6852553466" + (codigo ? ", app-argument=https://dashlabsapps.github.io/rebote/jugar/#" + codigo : "");
+document.head.appendChild(m);
+</script>
+<style>
+body { font-family: -apple-system, system-ui, sans-serif; margin: 0; background: #2b0f24; color: #fff4dc; line-height: 1.5; }
+main { max-width: 520px; margin: 0 auto; padding: 32px 24px; text-align: center; }
+h1 { font-size: 1.5em; }
+.codigo { font-size: 2.6em; font-weight: 800; letter-spacing: .12em; color: #ffe14d; margin: .3em 0; }
+.boton { display: inline-block; background: #ffe14d; color: #2b0f24; font-weight: 700; text-decoration: none; padding: 14px 24px; border-radius: 12px; }
+ol { text-align: left; padding-left: 1.3em; }
+.en { margin-top: 2.5em; padding-top: 1.5em; border-top: 1px solid rgba(255,244,220,.25); }
+</style>
+</head>
+<body>
+<main>
+<h1>Te invitaron a jugar Frontenis: Pelotazo</h1>
+<div data-codigo hidden><p>Código</p><p class="codigo"></p></div>
+<ol>
+<li>Instala o actualiza el juego (versión 1.1 o posterior, iPhone o iPad).</li>
+<li>Vuelve a tocar el enlace, o abre el juego y entra a “Con un amigo” › “Tengo un código”.</li>
+<li>La otra persona debe estar esperando en su pantalla.</li>
+</ol>
+<p><a class="boton" href="https://apps.apple.com/app/id6852553466">Ver en la App Store</a></p>
+<div class="en" lang="en">
+<h1>You're invited to play Frontenis: Pelotazo</h1>
+<ol>
+<li>Install or update the game (version 1.1 or later, iPhone or iPad).</li>
+<li>Tap the link again, or open the game and go to “With a friend” › “I have a code”.</li>
+<li>The other player must be waiting on their screen.</li>
+</ol>
+</div>
+</main>
+<script>
+if (codigo.length === 6) {
+  var c = document.querySelector("[data-codigo]");
+  c.querySelector(".codigo").textContent = codigo;
+  c.hidden = false;
+}
+</script>
+</body>
+</html>
